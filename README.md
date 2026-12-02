@@ -30,6 +30,7 @@
 - Hyuga Nakaguro and Koichiro Yoshino. "Exploring Emotional Nuances in Spoken Dialogue: Dataset Construction and Prediction of Emotional Dialogue Breakdown." Proceedings of the 16th International Workshop on Spoken Dialogue System Technology (IWSDS), 2026.
 
 ### 国内学会・大会発表 (Domestic Conference)
+- 中畔彪雅，三輪拓真，吉野幸一郎．"層別変調による対話属性識別." 人工知能学会 言語・音声理解と対話処理研究会 (第108回SLUD), 2026.
 - 中畔彪雅, 吉野幸一郎. "感情情報で制御するFiLMベース対話破綻検出モデル." 言語処理学会第32回年次大会 (NLP2026), 2026.
 - 中畔彪雅, 吉野幸一郎. "FiLMを活用した音声対話における感情的対話破綻検出." 人工知能学会 言語・音声理解と対話処理研究会 (第105回SLUD), 2025.
 - 中畔彪雅, 河野誠也, Canasai Kruengkrai, Angel Garcia Contreras, 千葉祐弥, 杉山弘晃, 吉野幸一郎. "パラ言語情報に着目したSpeech-to-Text対話ベンチマークデータセットの提案." 言語処理学会第31回年次大会 (NLP2025), 2025.
